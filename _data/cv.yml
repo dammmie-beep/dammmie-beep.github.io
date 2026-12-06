@@ -1,0 +1,112 @@
+# Rendered on the /cv/ page (cv_format: rendercv in _pages/cv.md).
+# Lines marked TODO need your input before you publish.
+cv:
+  name: Rashidat Sikiru
+  label: Data Scientist & ML Engineer
+  # email: you@example.com # TODO
+  location: Lagos, Nigeria
+  image: ""
+  summary: >-
+    ML engineer building speech and language AI for African languages: TTS/ASR data pipelines,
+    automated data QA and dataset documentation across Hausa, Yoruba, Igbo, Nigerian Pidgin and English.
+    BASE Fellow researching AI safety and data quality for low-resource languages.
+
+  social_networks:
+    - network: GitHub
+      username: dammmie-beep
+    # - network: LinkedIn # TODO
+    #   username: your-linkedin-handle
+
+  sections:
+    Experience:
+      - company: EqualyzAI
+        position: Data Scientist & ML Engineer
+        location: Lagos, Nigeria
+        # start_date: TODO (YYYY-MM)
+        end_date: present
+        highlights:
+          - Build and maintain audio data pipelines for TTS and ASR in English, Nigerian Pidgin, Hausa, Yoruba and Igbo, including Drive API batch operations, WAV-header duration calculation and ACX-style audio quality checks
+          - Built a Google Apps Script TTS collection and QA pipeline covering filename validation, technical QC, rejection logging and coverage reporting
+          - Built a text scraper for Nigerian-accented English (storybooks and Nigerian news sites) and a Label Studio workflow for reviewing Nigerian Pidgin sentences
+          - Coordinate data collection and review, including 420 hrs (STT) and 60 hrs (TTS) of family-planning audio across English, Pidgin and Hausa, and a community of 100+ audio contributors
+
+      - company: Data Science Nigeria (DSN)
+        position: Research Intern
+        location: Lagos, Nigeria
+        # start_date: TODO
+        # end_date: TODO
+        highlights:
+          - Joined after completing the DSN AI bootcamp # TODO: add 2-3 bullet points on what you worked on
+
+      - company: Capital Plus
+        position: Data Analyst
+        location: Nigeria
+        start_date: 2019
+        end_date: 2022-12
+
+      - company: National Youth Service Corps (NYSC)
+        position: Corps Member
+        location: Nigeria
+        start_date: 2018
+        end_date: 2019
+
+    Research:
+      - company: BASE Fellowship
+        position: Fellow, AI Safety Research
+        start_date: 2026
+        highlights:
+          - Completed the ARENA AI safety curriculum and 8 weeks of mentored research
+          - Co-authored a slice-level audit of AI safety training datasets in Hausa, Swahili and French and led the Hausa analysis
+
+      - company: NLP Data Quality Research
+        position: Researcher
+        highlights:
+          - Applied an explainability-based debugger to MasakhaPOS and MasakhaNER across 20 African languages on GPU and HPC (Alliance Canada / Narval)
+          - Found that annotation inconsistency, rather than model weakness, was the main source of errors in 17 of 20 languages
+          - Built a data-audit pipeline that scores African-language text along nine quality dimensions
+
+    Publications:
+      - title: "Language-Specific Gaps in AI Safety Training Datasets: A Slice-Level Audit of Hausa, Swahili, and French"
+        authors:
+          - Rashidat Sikiru et al. # TODO: full author list
+        publisher: arXiv
+        releaseDate: 2026
+        url: https://arxiv.org/pdf/2608.13695
+
+    Teaching & Community:
+      - company: Data Science Nigeria
+        position: Facilitator, DSN AI Bootcamp 2026
+        highlights:
+          - Led the expert project walkthrough "Building Self-Healing ML Systems" (monitoring, drift detection, retraining)
+          - Teach the Agent Frameworks session in the AI agents training programme leading to Uzemi 4.0
+          - Mentor two student teams building AI agents (Aethrix and VERA)
+
+      - company: Sisi in Tech (with DSN)
+        position: Facilitator
+        start_date: 2026-07
+        end_date: 2026-07
+        highlights:
+          - Ran a two-day AI workshop for women covering AI foundations, productivity tools, data analytics, career pathways and freelancing
+
+      - company: National AI Glossary (DSN)
+        position: Project Contributor
+        highlights:
+          - Defined new AI terms, built the expert review forms and manage expert reviewers for Hausa, Yoruba, Igbo and Pidgin AI terminology
+
+    Education:
+      - institution: "TODO: University name"
+        area: Agricultural Economics
+        studyType: Bachelor's degree
+        end_date: 2018
+        score: "4.38/5 (Second Class Upper)"
+
+    Skills:
+      - name: ML & NLP
+        icon: fa-solid fa-brain
+        keywords: "Python, PyTorch, scikit-learn, Hugging Face, NLP, speech data (TTS/ASR), RAG, AI agents" # TODO: adjust to your real stack
+      - name: Data & MLOps
+        icon: fa-solid fa-gears
+        keywords: "Data pipelines, data quality auditing, Label Studio, Google Apps Script, Drive API, MLOps, HPC/GPU training"
+      - name: Languages worked with
+        icon: fa-solid fa-language
+        keywords: "Hausa, Yoruba, Igbo, Nigerian Pidgin, English"

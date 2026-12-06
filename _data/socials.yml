@@ -1,0 +1,11 @@
+# Social links shown on the About page (and navbar), in this order.
+# Reference: https://github.com/george-gca/jekyll-socials
+# TODO: uncomment and fill in the lines marked TODO.
+
+# cv_pdf: /assets/pdf/Rashidat_Sikiru_CV.pdf # TODO: add your CV PDF at this path, then uncomment
+# email: you@example.com # TODO: your email
+github_username: dammmie-beep
+# linkedin_username: your-linkedin-handle # TODO: the part after linkedin.com/in/
+# medium_username: "@your-medium-handle" # TODO: your Medium handle
+# scholar_userid: # TODO: Google Scholar ID, if you have a profile
+rss_icon: true

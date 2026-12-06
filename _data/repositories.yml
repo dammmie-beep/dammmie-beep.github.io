@@ -1,0 +1,12 @@
+github_users:
+  - dammmie-beep
+
+repo_description_lines_max: 2
+
+github_repos:
+  - dammmie-beep/banking-conversational-ai-agent
+  - dammmie-beep/credit-risk-mlops
+  - dammmie-beep/data-cleaning-agent
+  - dammmie-beep/data-quality-pipeline
+  - dammmie-beep/document_rag_system
+  - dammmie-beep/naija-langid
