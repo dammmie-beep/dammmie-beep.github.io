@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://dammmie-beep.github.io/sitemap.xml
